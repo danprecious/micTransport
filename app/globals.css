@@ -24,3 +24,26 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+.hero{
+  background: url('/img/heroImage.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.btn1 {
+  @apply bg-lime-400 border-b-4 border-b-white text-black px-5 py-2  hover:bg-black cursor-pointer hover:text-lime-400 transition-all duration-300;
+}
+
+.btn2 {
+  @apply bg-transparent border-2 border-white text-white px-5 py-2 hover:bg-white hover:text-black cursor-pointer transition-all duration-300;
+}
+
+.secSpacing {
+  @apply lg:py-20 py-10 px-4 lg:px-20;
+}
+
+.pageSpacing {
+  @apply py-10 mt-30 px-4 lg:px-10 flex flex-col gap-20;
+}
